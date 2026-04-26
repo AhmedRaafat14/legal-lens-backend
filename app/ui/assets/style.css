@@ -1,0 +1,199 @@
+/* Header/Upper bar styling */
+header[data-testid="stHeader"] {
+    background-color: #000000 !important;
+    border-bottom: 1px solid #333333;
+}
+
+/* Hide hamburger menu */
+button[data-testid="baseButton-headerNoPadding"] {
+    display: none !important;
+}
+
+/* Hide fullscreen button */
+button[title="View fullscreen"] {
+    display: none !important;
+}
+
+/* Base theme colors */
+:root {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-tertiary: #363636;
+    --text-primary: #ffffff;
+    --text-secondary: #e0e0e0;
+    --accent-primary: #7289da;
+    --accent-secondary: #5865f2;
+    --border-color: #404040;
+}
+
+/* Main container styling */
+.main {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Sidebar and main content text */
+.main .stMarkdown,
+[data-testid="stSidebar"] .stMarkdown,
+.main label,
+[data-testid="stSidebar"] label,
+.stMarkdown,
+p {
+    color: var(--text-primary) !important;
+}
+
+/* Main headings */
+h1, h2, h3, h4, h5, h6,
+.main h1, .main h2, .main h3, .main h4, .main h5, .main h6,
+[data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 {
+    color: var(--text-primary) !important;
+    font-weight: 600 !important;
+}
+
+/* Chat messages styling */
+/* Streamlit chat message container styling */
+[data-testid="stChatMessageContent"] {
+    background-color: var(--bg-secondary);
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin: 10px 0;
+    color: var(--text-primary);
+    max-width: 80%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--accent-secondary);
+}
+
+/* Button styling */
+.stButton > button {
+    background-color: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 10px !important;
+    transition: all 0.2s ease !important;
+    padding: 0.5rem 1rem !important;
+}
+
+.stButton > button:hover {
+    background-color: var(--bg-secondary) !important;
+    border-color: var(--accent-primary) !important;
+    transform: translateY(-1px);
+}
+
+/* Text area styling */
+.stTextArea textarea {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 10px !important;
+    padding: 15px !important;
+    font-size: 1rem !important;
+}
+
+.stTextArea textarea:focus {
+    border-color: var(--accent-primary) !important;
+    box-shadow: 0 0 0 2px rgba(114, 137, 218, 0.2) !important;
+}
+
+/* Radio button styling */
+.stRadio > div {
+    background-color: var(--bg-secondary) !important;
+    padding: 10px !important;
+    border-radius: 10px !important;
+}
+
+.stRadio > div > label {
+    color: var(--text-primary) !important;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: var(--bg-primary) !important;
+    border-right: 1px solid var(--border-color) !important;
+}
+
+/* Hide Streamlit branding */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* Dark theme base */
+.stApp {
+    background-color: var(--bg-primary) !important;
+}
+
+/* Example queries section */
+.query-bubble {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 10px !important;
+    padding: 10px 15px !important;
+    margin: 5px 0 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.query-bubble:hover {
+    background-color: var(--bg-tertiary) !important;
+    border-color: var(--accent-primary) !important;
+}
+
+/* Spinner and loading states */
+.stSpinner > div {
+    border-color: var(--accent-primary) !important;
+}
+
+/* Error messages */
+.stAlert {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border-radius: 10px !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--bg-tertiary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-primary);
+}
+
+/* Tab styling */
+[data-testid="stTabs"] {
+    background-color: var(--bg-secondary);
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 15px;
+}
+
+[data-testid="stTabs"] button[role="tab"] {
+    background-color: transparent;
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-transform: capitalize;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stTabs"] button[role="tab"]:hover {
+    background-color: var(--bg-tertiary);
+    color: var(--accent-primary);
+}
+
+[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    background-color: var(--bg-tertiary);
+    color: var(--accent-primary);
+    border-bottom: 2px solid var(--accent-primary);
+}

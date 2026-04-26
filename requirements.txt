@@ -1,0 +1,47 @@
+# Core Web + API
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+
+# LLMs + AWS Bedrock
+boto3==1.38.9
+botocore==1.38.9
+
+# Pydantic & Validation
+pydantic==2.11.4
+pydantic-settings==2.9.1
+
+# Logging
+loguru==0.7.3
+
+# UI Layer
+streamlit==1.45.0
+
+# HTTP Requests
+httpx==0.28.1
+
+# Linting & Formatting
+ruff==0.11.8
+black==25.1.0
+
+# Testing
+pytest==8.3.5
+pytest-asyncio==0.26.0
+
+# LangChain Support
+langchain==0.3.25
+langchain-community==0.3.23
+langchain-core==0.3.58
+langchain-aws==0.2.22
+
+# LangGraph
+langgraph==0.4.1
+
+# PreCommit Framework to manage git hooks
+pre-commit==4.2.0
+
+# News agent
+newspaper3k==0.2.8
+lxml-html-clean==0.4.2
+
+# MCP Dependencies
+mcp>=1.9.1  # MCP library for server interactions

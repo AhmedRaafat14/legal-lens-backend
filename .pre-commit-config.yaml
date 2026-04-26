@@ -1,0 +1,12 @@
+repos:
+  - repo: local
+    hooks:
+      - id: check-pypi-deps
+        name: Check for outdated PyPI dependencies
+        entry: python .github/scripts/check_deps.py
+        language: python
+        types: [python]
+        verbose: true
+        pass_filenames: false
+        additional_dependencies:
+          - requests

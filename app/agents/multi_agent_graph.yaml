@@ -1,0 +1,31 @@
+# Multi-Agent Graphs Configuration
+# This file defines multiple LangGraph workflows that can be loaded by name
+
+# Each graph is defined with its own nodes and edges
+graphs:
+  contract_analysis_graph:
+    description: "Analyze employment contracts under Saudi Arabian law clause-by-clause"
+    nodes:
+      - name: contract_analysis_agent
+        type: agent
+    edges:
+      - source: contract_analysis_agent
+        condition: always
+
+  # Example of another graph that could be added in the future
+  # research_graph:
+  #   description: "A graph that searches for information and generates summaries with citations"
+  #   nodes:
+  #     - search_agent
+  #     - summarize_agent
+  #     - citation_agent
+  #   edges:
+  #     - source: search_agent
+  #       target: summarize_agent
+  #       condition: always
+  #     - source: summarize_agent
+  #       target: citation_agent
+  #       condition: always
+  #     - source: citation_agent
+  #       target: "__end__"
+  #       condition: always

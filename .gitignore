@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Environment
+.env
+venv/
+env/
+ENV/
+.venv
+logs/
+
+# Ruff
+.ruff_cache/
+
+# Test
+.pytest_cache/
